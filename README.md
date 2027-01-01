@@ -3,10 +3,6 @@
 
 **Associate Engineer Intern @ PineXtoken Labs | AI & Machine Learning Enthusiast**
 
-<p align="center">
-  <img src="assets/profile.jpg" width="180" alt="Hima Bindu"/>
-</p>
-
 📍 Bengaluru, Karnataka, India
 
 - LinkedIn: [Hardageri Hima Bindu](https://www.linkedin.com/in/hardageri-hima-bindu-174204294)
