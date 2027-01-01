@@ -1,5 +1,5 @@
 
-# Hi, I'm Hardageri Hima Bindu 👋
+# Hi, I'm Hardageri Hima Bindu 
 
 **Associate Engineer Intern @ PineXtoken Labs | AI & Machine Learning Enthusiast**
 
